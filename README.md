@@ -1,6 +1,6 @@
 # Proyecto de Evaluación GitHub y Markdown
 ## Descripción
-Este repositorio forma parte de una "actividad de evaluación" cuyo objetivo es comprobar el uso correcto de  :
+Este repositorio forma parte de una 'actividad de evaluación' cuyo objetivo es comprobar el uso correcto de  :
 - Git y Github
 - Markdown
 - Buenas prácticas de documentación técnica 
